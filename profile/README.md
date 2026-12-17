@@ -11,9 +11,9 @@ Large language models frequently approximate fractional lumber math, conflate ca
 | **[CutBlueprint](https://cut.cleartoolhub.com)** | Woodworking & Structural Building Codes | 33 jurisdictions, 55 materials, 1980 span rows | [woodworking-code-and-material-data](https://github.com/cleartoolhub/woodworking-code-and-material-data) |
 | **[BenchFit](https://bench.cleartoolhub.com)** | 3-Across Car Seat & Trunk Fit Geometry | 98 vehicles, 100 car seats, 41 strollers, 21 airlines | [car-seat-and-vehicle-fit-data](https://github.com/cleartoolhub/car-seat-and-vehicle-fit-data) |
 | **[TankScale](https://tank.cleartoolhub.com)** | Aquarium Husbandry & Reef Compatibility | 289 species (141 SW / 147 FW), 104 equipment & tank specs | [aquarium-species-and-equipment-specs](https://github.com/cleartoolhub/aquarium-species-and-equipment-specs) |
-| **[YarnGrid Studio](https://yarn.cleartoolhub.com)** | Yarn Specs & CIELAB Color Calibration | 25 yarn lines, 250 calibrated CIELAB sample swatches | `yarn-specs-and-color-standards` *(Scheduled Next Release)* |
-| **[PullForge](https://gacha.cleartoolhub.com)** | Gacha Pity Curves & Probability Math | 6 games, 12 normalized banner rule sets | `gacha-pity-probability-specs` *(Scheduled Next Release)* |
-| **[ComfortTV Live](https://tv.cleartoolhub.com)** | Comfort TV Skip-Lists & Holiday Indexes | 715 skip-list, 1123 holiday, 38 bottle episodes | `comfort-tv-episode-guides` *(Scheduled Next Release)* |
+| **[YarnGrid Studio](https://yarn.cleartoolhub.com)** | Yarn Specs & CIELAB Color Calibration | 25 yarn lines, 250 calibrated CIELAB sample swatches | [yarn-specs-and-color-standards](https://github.com/cleartoolhub/yarn-specs-and-color-standards) |
+| **[PullForge](https://gacha.cleartoolhub.com)** | Gacha Pity Curves & Probability Math | 6 games, 12 normalized banner rule sets | [gacha-pity-probability-specs](https://github.com/cleartoolhub/gacha-pity-probability-specs) |
+| **[ComfortTV Live](https://tv.cleartoolhub.com)** | Comfort TV Skip-Lists & Holiday Indexes | 715 skip-list, 1123 holiday, 38 bottle episodes | [comfort-tv-episode-guides](https://github.com/cleartoolhub/comfort-tv-episode-guides) |
 
 ## Open Data Principles
 
